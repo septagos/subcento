@@ -232,7 +232,7 @@ AGENT_CARD = {
     "provider": {
         "organization": "Alterfield",
         "url": "https://subcento.alterfield.com",
-        "email": "subcento@pm.me",
+        "email": "subcento@alterfield.com",
     },
     "transport": {"protocol": "HTTP+JSON", "payment": "x402 v2 per endpoint (see x402 blocks below)"},
     "capabilities": {"signed_verdicts": True, "fail_closed": True, "streaming": False},
@@ -338,7 +338,7 @@ OPENAPI = {
         "contact": {
             "name": "Subcento, operated by Alterfield",
             "url": "https://subcento.alterfield.com",
-            "email": "subcento@pm.me",
+            "email": "subcento@alterfield.com",
         },
         "description": (
             "Verifies an on-chain transaction BEFORE an AI agent signs it. Four layers: "

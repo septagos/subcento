@@ -119,4 +119,4 @@ Live on Base mainnet · indexed on [x402scan](https://x402scan.com) · discovery
 
 ## License
 
-MIT, see [LICENSE](LICENSE). Contact: subcento@pm.me
+MIT, see [LICENSE](LICENSE). Contact: subcento@alterfield.com

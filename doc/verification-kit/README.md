@@ -88,4 +88,4 @@ Production `verify_key`: `99d59000e66922a9…` (full value at `/health`). The pr
 half was generated once on the production host, lives at 600 perms, and has never
 left it.
 
-MIT · subcento@pm.me
+MIT · subcento@alterfield.com
